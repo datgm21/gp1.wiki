@@ -10,3 +10,6 @@
 - 戦闘処理のテスト
 - 戦闘シーンのウィンドウシステム作成
 - ウィンドウシステムのテスト
+
+## 参考
+- [ぜのぺ. ミニチュアナイツ](https://unityroom.com/games/miniature_knights)
